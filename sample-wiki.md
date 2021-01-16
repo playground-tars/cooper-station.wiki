@@ -5,7 +5,12 @@
 
 **Sample**
 
-_git add ._
-_git status_
-_git commit -m_
-_git push_
+`git add .`
+`git commit -m`
+`git push`
+
+* first
+* second
+* three
+
+1. number
